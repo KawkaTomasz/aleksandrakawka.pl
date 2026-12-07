@@ -43,7 +43,7 @@ const IMAGES = [
   { name: 'studio-4', ratio: 4 / 5, color: C.ph1, label: 'Studio 4 · 4:5' },
   { name: 'studio-5', ratio: 4 / 5, color: C.ph2, label: 'Studio 5 · 4:5' },
   { name: 'usluga-slubny', ratio: 2 / 3, color: C.ph2, label: 'Makijaż ślubny · 2:3' },
-  { name: 'usluga-okolicznosciowy', ratio: 2 / 3, color: C.ph3, label: 'Makijaż okazjonalny · 2:3' },
+  { name: 'usluga-okolicznosciowy', ratio: 2 / 3, color: C.ph3, label: 'Makijaż okazjonalny · 2:3', focus: [0.52, 0.4] },
   { name: 'usluga-fryzury', ratio: 2 / 3, color: C.ph3, label: 'Stylizacja fryzur · 2:3' },
   { name: 'usluga-makijaz-fryzura', ratio: 2 / 3, color: C.ph2, label: 'Pakiet ślubny · 2:3' },
   { name: 'szkolenie-dla-siebie', ratio: 4 / 5, color: C.ph1, label: 'Na użytek własny · 4:5' },
