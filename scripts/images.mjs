@@ -3,6 +3,8 @@
 //   1. Wrzuć oryginał do assets/img/src/ pod nazwą z listy IMAGES (np. o-mnie.jpg).
 //      Obsługiwane: .jpg .jpeg .png .webp .avif .tif .tiff
 //   2. Uruchom: npm run images
+//      Tylko wybrane zdjęcia: npm run images -- szkolenie-dla-siebie o-mnie
+//      (bez nazw skrypt przetwarza wszystko, a brakujące oryginały zastępuje placeholderami)
 //
 // Zdjęcie jest kadrowane do proporcji z listy (fit: cover, strategia „attention”,
 // czyli kadr na najciekawszym fragmencie). Kadr możesz wymusić polem `position`
@@ -46,7 +48,7 @@ const IMAGES = [
   { name: 'usluga-okolicznosciowy', ratio: 2 / 3, color: C.ph3, label: 'Makijaż okazjonalny · 2:3', focus: [0.52, 0.4] },
   { name: 'usluga-fryzury', ratio: 2 / 3, color: C.ph3, label: 'Stylizacja fryzur · 2:3' },
   { name: 'usluga-makijaz-fryzura', ratio: 2 / 3, color: C.ph2, label: 'Pakiet ślubny · 2:3' },
-  { name: 'szkolenie-dla-siebie', ratio: 4 / 5, color: C.ph1, label: 'Na użytek własny · 4:5' },
+  { name: 'szkolenie-dla-siebie', ratio: 4 / 5, color: C.ph1, label: 'Na użytek własny · 4:5', focus: [0.5, 0.3] },
   { name: 'szkolenie-poczatkujace', ratio: 4 / 5, color: C.ph3, label: 'Dla makijażystów · 4:5' },
   { name: 'szkolenie-indywidualne', ratio: 4 / 5, color: C.ph2, label: 'Dla stylistów fryzur · 4:5' },
   { name: 'portfolio-01', ratio: 3 / 4, color: C.ph2, label: 'Portfolio 01 · 3:4', focus: [0.5, 0.3] },
@@ -92,7 +94,15 @@ async function writeFormats(pipeline, base) {
 await mkdir(SRC, { recursive: true });
 let fromPhotos = 0;
 
-for (const img of IMAGES) {
+const only = process.argv.slice(2);
+const unknown = only.filter((n) => !IMAGES.some((img) => img.name === n));
+if (unknown.length) {
+  console.error(`Nieznane nazwy: ${unknown.join(', ')}`);
+  process.exit(1);
+}
+const selected = only.length ? IMAGES.filter((img) => only.includes(img.name)) : IMAGES;
+
+for (const img of selected) {
   const src = findSource(img.name);
   const variants = img.variants ?? [{ suffix: '', ratio: img.ratio }];
   let meta;
@@ -119,11 +129,11 @@ for (const img of IMAGES) {
   console.log(`${src ? '✓ zdjęcie   ' : '· placeholder'}  ${img.name}`);
 }
 
-const og = findSource('og');
+const og = only.length ? null : findSource('og');
 if (og) {
   await sharp(og).rotate().resize(1200, 630, { fit: 'cover', position: sharp.strategy.attention })
     .jpeg({ quality: 82, mozjpeg: true }).toFile(join(OUT, 'og.jpg'));
   console.log('✓ zdjęcie     og (1200×630)');
 }
 
-console.log(`\nGotowe: ${fromPhotos}/${IMAGES.length} ze zdjęć, reszta to placeholdery.`);
+console.log(`\nGotowe: ${fromPhotos}/${selected.length} ze zdjęć, reszta to placeholdery.`);
