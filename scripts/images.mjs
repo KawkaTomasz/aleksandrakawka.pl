@@ -50,7 +50,7 @@ const IMAGES = [
   { name: 'usluga-makijaz-fryzura', ratio: 2 / 3, color: C.ph2, label: 'Pakiet ślubny · 2:3' },
   { name: 'szkolenie-dla-siebie', ratio: 4 / 5, color: C.ph1, label: 'Na użytek własny · 4:5', focus: [0.5, 0.3] },
   { name: 'szkolenie-poczatkujace', ratio: 4 / 5, color: C.ph3, label: 'Dla makijażystów · 4:5' },
-  { name: 'szkolenie-indywidualne', ratio: 4 / 5, color: C.ph2, label: 'Dla stylistów fryzur · 4:5' },
+  { name: 'szkolenie-indywidualne', ratio: 4 / 5, color: C.ph2, label: 'Dla stylistów fryzur · 4:5', focus: [0.5, 0.45] },
   { name: 'portfolio-01', ratio: 3 / 4, color: C.ph2, label: 'Portfolio 01 · 3:4', focus: [0.5, 0.3] },
   { name: 'portfolio-02', ratio: 4 / 5, color: C.ph3, label: 'Portfolio 02 · 4:5', focus: [0.5, 0.42] },
   { name: 'portfolio-04', ratio: 4 / 5, color: C.ph4, label: 'Portfolio 04 · 4:5', labelColor: LABEL.light },
