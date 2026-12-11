@@ -44,7 +44,7 @@ const IMAGES = [
   { name: 'studio-3', ratio: 4 / 5, color: C.ph3, label: 'Studio 3 · 4:5' },
   { name: 'studio-4', ratio: 4 / 5, color: C.ph1, label: 'Studio 4 · 4:5' },
   { name: 'studio-5', ratio: 4 / 5, color: C.ph2, label: 'Studio 5 · 4:5' },
-  { name: 'usluga-slubny', ratio: 2 / 3, color: C.ph2, label: 'Makijaż ślubny · 2:3' },
+  { name: 'usluga-slubny', ratio: 2 / 3, color: C.ph2, label: 'Makijaż ślubny · 2:3', focus: [0.5, 0.46] },
   { name: 'usluga-okolicznosciowy', ratio: 2 / 3, color: C.ph3, label: 'Makijaż okazjonalny · 2:3', focus: [0.52, 0.4] },
   { name: 'usluga-fryzury', ratio: 2 / 3, color: C.ph3, label: 'Stylizacja fryzur · 2:3', focus: [0.5, 0.48] },
   { name: 'usluga-makijaz-fryzura', ratio: 2 / 3, color: C.ph2, label: 'Pakiet ślubny · 2:3' },
@@ -60,6 +60,7 @@ const IMAGES = [
   { name: 'portfolio-08', ratio: 3 / 2, color: C.ph2, label: 'Portfolio 08 · 3:2' },
   { name: 'portfolio-09', ratio: 4 / 5, color: C.ph3, label: 'Portfolio 09 · 4:5', position: 'top' },
   { name: 'portfolio-10', ratio: 3 / 4, color: C.ph2, label: 'Portfolio 10 · 3:4', focus: [0.5, 0.46] },
+  { name: 'portfolio-11', ratio: 3 / 4, color: C.ph3, label: 'Portfolio 11 · 3:4', focus: [0.5, 0.42] },
 ];
 
 const findSource = (name) => EXTS.map((e) => join(SRC, `${name}.${e}`)).find((p) => existsSync(p));
