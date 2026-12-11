@@ -59,6 +59,7 @@ const IMAGES = [
   { name: 'portfolio-07', ratio: 3 / 4, color: C.ph3, label: 'Portfolio 07 · 3:4' },
   { name: 'portfolio-08', ratio: 3 / 2, color: C.ph2, label: 'Portfolio 08 · 3:2' },
   { name: 'portfolio-09', ratio: 4 / 5, color: C.ph3, label: 'Portfolio 09 · 4:5', position: 'top' },
+  { name: 'portfolio-10', ratio: 3 / 4, color: C.ph2, label: 'Portfolio 10 · 3:4', focus: [0.5, 0.46] },
 ];
 
 const findSource = (name) => EXTS.map((e) => join(SRC, `${name}.${e}`)).find((p) => existsSync(p));
