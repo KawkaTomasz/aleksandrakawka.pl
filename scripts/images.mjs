@@ -53,7 +53,6 @@ const IMAGES = [
   { name: 'szkolenie-indywidualne', ratio: 4 / 5, color: C.ph2, label: 'Dla stylistów fryzur · 4:5' },
   { name: 'portfolio-01', ratio: 3 / 4, color: C.ph2, label: 'Portfolio 01 · 3:4', focus: [0.5, 0.3] },
   { name: 'portfolio-02', ratio: 4 / 5, color: C.ph3, label: 'Portfolio 02 · 4:5', focus: [0.5, 0.42] },
-  { name: 'portfolio-03', ratio: 1, color: C.ph3, label: 'Portfolio 03 · 1:1', focus: [0.5, 0.42] },
   { name: 'portfolio-04', ratio: 4 / 5, color: C.ph4, label: 'Portfolio 04 · 4:5', labelColor: LABEL.light },
   { name: 'portfolio-05', ratio: 4 / 5, color: C.ph2, label: 'Portfolio 05 · 4:5', focus: [0.5, 0.4] },
   { name: 'portfolio-06', ratio: 4 / 5, color: C.ph2, label: 'Portfolio 06 · 4:5', focus: [0.52, 0.4] },
