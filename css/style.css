@@ -1310,6 +1310,8 @@ html.has-lightbox { overflow: hidden; }
 .prose li { margin-bottom: 0.4rem; }
 .prose a:not(.btn) { color: var(--c-brown); text-decoration: underline; text-underline-offset: 0.2em; overflow-wrap: anywhere; }
 .prose a:not(.btn):hover { color: var(--c-ink); }
+.faq__answer a, .contact__area a { color: var(--c-brown); text-decoration: underline; text-underline-offset: 0.2em; }
+.faq__answer a:hover, .contact__area a:hover { color: var(--c-ink); }
 .prose .meta { color: var(--c-muted); font-size: 0.875rem; }
 
 /* ---------- Animacje (przewijanie) ---------- */
