@@ -33,7 +33,7 @@ scripts/                    narzędzia: obrazy, wspólne fragmenty, krytyczny CS
    | `studio-2.jpg` … `studio-5.jpg` | galeria „Zajrzyj do środka” na /studio/ | 4:5 |
    | `usluga-slubny.jpg`, `usluga-okolicznosciowy.jpg`, `usluga-fryzury.jpg`, `usluga-makijaz-fryzura.jpg` | karty oferty na głównej + /oferta/ | 2:3 |
    | `szkolenie-dla-siebie.jpg`, `szkolenie-poczatkujace.jpg`, `szkolenie-indywidualne.jpg` | karty szkoleń na głównej + /szkolenia/ | 4:5 |
-   | `portfolio-01.jpg`, `portfolio-02.jpg`, `portfolio-04.jpg` … `portfolio-11.jpg` | galeria | 3:4, 4:5, 4:5, 4:5, 4:5, 3:4, 3:2, 4:5, 3:4, 3:4 |
+   | `portfolio-01.jpg`, `portfolio-02.jpg`, `portfolio-04.jpg` … `portfolio-12.jpg` | galeria | 3:4, 4:5, 4:5, 4:5, 4:5, 3:4, 3:2, 4:5, 3:4, 3:4, 3:4 |
    | `og.jpg` (opcjonalnie) | podgląd linku na Facebooku/Messengerze | 1200×630 |
 
    Dozwolone też `.jpeg .png .webp .avif .tif`. Zdjęcie jest automatycznie kadrowane do proporcji
